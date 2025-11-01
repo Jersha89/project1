@@ -1,8 +1,8 @@
-// Lane 1 (North), Lane 2 (East), Lane 3 (South), Lane 4 (West)
+
 int redLeds[1] = {13};
 int greenLeds[1] = {12};
 
-int vehicleCount[4] = {0};  // Simulated vehicle counts
+int vehicleCount[4] = {0};  
 bool ambulanceDetected[4] = {false};  
 
 void setup() {
